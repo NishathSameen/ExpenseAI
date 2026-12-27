@@ -151,4 +151,4 @@ B.Tech – Artificial Intelligence & Machine Learning
 
 GitHub: [NishathSameen](https://github.com/NishathSameen)
 
-LinkedIn: [Connect with me](linkedin.com/in/nishath-sameen-8320b5375)
+LinkedIn: Connect(linkedin.com/in/nishath-sameen-8320b5375)
