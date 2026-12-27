@@ -1,6 +1,6 @@
-ExpenseAI – Personal Expense Categorizer & Anomaly Detector
+# ExpenseAI – Personal Expense Categorizer & Anomaly Detector
 
- #About the Project
+## About the Project
 
 ExpenseAI is a Python-based project that helps users understand and manage their daily expenses. It automatically categorizes transactions and identifies unusual spending patterns using Machine Learning.
 
@@ -8,7 +8,7 @@ The project takes transaction details from a CSV file, predicts the category of 
 
 I developed this project to explore how Machine Learning can be used to solve real-world problems in personal finance.
 
-#Features
+## Features
 
 - **Automatic Expense Categorization:** Classifies transactions into different categories using Machine Learning.
 - **Anomaly Detection:** Identifies unusual transactions and spending patterns.
